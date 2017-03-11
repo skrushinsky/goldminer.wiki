@@ -1,4 +1,4 @@
 # Документация по проекту GoldMiner
 
-* [Возвращаемые данные](GoldMinerResult)
+* [Формат данных](GoldMinerResult)
 * [Анонимный сбор данных](GoldMinerAnonymity)
