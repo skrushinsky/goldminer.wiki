@@ -4,5 +4,6 @@
 * [Формат данных](GoldMinerResult)
 * [Анонимизация](GoldMinerAnonymity)
 * [Конфигурация](GoldMinerConfiguration)
+* [Примеры запуска](GoldMinerUsage)
 
 - - -
