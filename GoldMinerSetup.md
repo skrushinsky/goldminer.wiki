@@ -49,6 +49,6 @@ $ python setup.py install develop
 $ cp conf/default.conf conf/local.conf
 ```
 
-Если нужно: внесите в `local.conf` изменения.
+Если нужно: внесите в `local.conf` изменения. См. [Конфигурация](GoldMinerConfiguration)
 
 - - -
